@@ -1,4 +1,4 @@
-Отрекдактируйте путь к serial порту в файле `booblik/booblik/ping.py`
+Отредактируйте путь к serial порту в файле `booblik/booblik/ping.py`
 ``` python
 self.config = PingConfig(
   '/dev/ttyUSB0', #вставьте порт к которому подключен эхолот
